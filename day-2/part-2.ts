@@ -6,7 +6,7 @@
 const INPUT_FILE_PATH = './resources/input-2.txt'
 
 async function main() {
-  console.log('-- Running Day 2 Part 1 --')
+  console.log('-- Running Day 2 Part 2 --')
 
   const file = Bun.file(INPUT_FILE_PATH)
   const ranges = await file.text()
