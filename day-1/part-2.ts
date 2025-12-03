@@ -3,13 +3,14 @@
  * https://adventofcode.com/2025/day/1#part2
  */
 
+const INPUT_FILE_PATH = './resources/input-1.txt'
 const STARTING_STEP = 50
 const MAX_STEP = 99
 
 async function main() {
   console.log('-- Running Day 1 Part 2 --')
 
-  const file = Bun.file('../resources/input.txt')
+  const file = Bun.file(INPUT_FILE_PATH)
   const text = await file.text()
   const rotations = text.trim().split(/\s+/)
 
@@ -17,14 +18,14 @@ async function main() {
   let totalNumOfZeros = 0
   for (const rotation of rotations) {
     const int = getIntFromRotation(rotation)
-    const { newStep, numOfZeros: zeros } = rotate(step, int)
+    const { newStep, numOfZeros } = rotate(step, int)
 
     // console.log(
     //   `Rotation: ${rotation}, From: ${step} To: ${newStep}, Zeros crossed: ${zeros}`,
     // )
 
     step = newStep
-    totalNumOfZeros += zeros
+    totalNumOfZeros += numOfZeros
   }
 
   console.log('Answer: ', totalNumOfZeros)

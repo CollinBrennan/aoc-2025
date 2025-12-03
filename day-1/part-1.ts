@@ -3,13 +3,14 @@
  * https://adventofcode.com/2025/day/1#part2
  */
 
+const INPUT_FILE_PATH = './resources/input-1.txt'
 const STARTING_STEP = 50
 const MAX_STEP = 99
 
 async function main() {
   console.log('-- Running Day 1 Part 1 --')
 
-  const file = Bun.file('../resources/input.txt')
+  const file = Bun.file(INPUT_FILE_PATH)
   const text = await file.text()
   const rotations = text.trim().split(/\s+/)
 

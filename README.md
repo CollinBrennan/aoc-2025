@@ -5,7 +5,7 @@ My repo for [Advent of Code 2025](https://adventofcode.com/2025)
 ## Progress
 
 - [x] Day 1
-- [ ] Day 2
+- [x] Day 2
 - [ ] Day 3
 - [ ] Day 4
 - [ ] Day 5
