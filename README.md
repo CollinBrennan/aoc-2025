@@ -8,7 +8,7 @@ My repo for [Advent of Code 2025](https://adventofcode.com/2025)
 - [x] Day 2
 - [x] Day 3
 - [x] Day 4
-- [ ] Day 5
+- [x] Day 5
 - [ ] Day 6
 - [ ] Day 7
 - [ ] Day 8
